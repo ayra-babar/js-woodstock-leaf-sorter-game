@@ -26,7 +26,7 @@ let activeLeaves = [];
  */
 function startGame() {
     myGameArea.start();
-    setUpAudio("assets/great-pumpkin-waltz.mp3");
+    setUpAudio("great-pumpkin-waltz.mp3");
 
     // create a div container to hold level buttons
     const buttonsWrap = document.createElement("div");
@@ -48,7 +48,7 @@ function startGame() {
 
     // create and add the woodstock game piece component to the main menu page
     const img = new Image();
-    img.src = "assets/flying-woodstock.png";
+    img.src = "flying-woodstock.png";
     myGamePiece = new component(img, 640, 73);
 
     // animates the game title by typing each character one at a time in a loop
@@ -264,7 +264,7 @@ function setLevel(level) {
     currentLevel = level;
     inMenu = false;
     clearMainMenu();
-    setNewBackground("assets/level-background.jpg");
+    setNewBackground("level-background.jpg");
     showRules();
 }
 
@@ -530,9 +530,9 @@ class Leaf {
         this.collected = false;
 
         this.img = new Image();
-        if(type === "orange") this.img.src = "assets/orange-leaf.png";
-        else if(type === "yellow") this.img.src = "assets/yellow-leaf.png";
-        else this.img.src = "assets/brown-leaf.png";
+        if(type === "orange") this.img.src = "orange-leaf.png";
+        else if(type === "yellow") this.img.src = "yellow-leaf.png";
+        else this.img.src = "brown-leaf.png";
     }
    
     update() {
@@ -629,8 +629,8 @@ class bucket {
         this.y = y;
 
         this.img = new Image();
-        if(type === "orange") this.img.src = "assets/orange-bucket.png";
-        else if(type === "yellow") this.img.src = "assets/yellow-bucket.png";
+        if(type === "orange") this.img.src = "orange-bucket.png";
+        else if(type === "yellow") this.img.src = "yellow-bucket.png";
     }
 
     draw() {
@@ -678,9 +678,9 @@ function createBuckets() {
  * @returns {void}
  */
 function level1(){
-    changeAudio("assets/theme-song.mp3");
+    changeAudio("theme-song.mp3");
     showCountdown(3000);
-    activeWoodstock = new woodstock("assets/flying-woodstock.png");
+    activeWoodstock = new woodstock("flying-woodstock.png");
     activeWoodstock.activateControls();
     showPoints(activeWoodstock.points);
     addLeaves("orange", 2);
@@ -698,9 +698,9 @@ function level1(){
  * @returns {void}
  */
 function level2(){
-    changeAudio("assets/theme-song.mp3");
+    changeAudio("theme-song.mp3");
     showCountdown(2500);
-    activeWoodstock = new woodstock("assets/flying-woodstock.png");
+    activeWoodstock = new woodstock("flying-woodstock.png");
     activeWoodstock.activateControls();
     showPoints(activeWoodstock.points);
     addLeaves("orange", 3);
@@ -718,9 +718,9 @@ function level2(){
  * @returns {void}
  */
 function level3(){
-    changeAudio("assets/theme-song.mp3");
+    changeAudio("theme-song.mp3");
     showCountdown(2500);
-    activeWoodstock = new woodstock("assets/flying-woodstock.png");
+    activeWoodstock = new woodstock("flying-woodstock.png");
     activeWoodstock.activateControls();
     showPoints(activeWoodstock.points);
     addLeaves("orange", 4);
@@ -765,7 +765,7 @@ function resultPage(points) {
     document.getElementById("point-box").remove();
     myGameArea.clear();
     activeWoodstock = null;
-    setNewBackground("assets/ending-page-background.jpg");
+    setNewBackground("ending-page-background.jpg");
 
     // show the points & ending message
     const ending = document.createElement("span");
@@ -775,13 +775,13 @@ function resultPage(points) {
         ending.innerHTML = `
             <h2>nice work!</h2>
             <p><bold>total points: </bold> ${points}</p>
-            <img src="assets/win.jpg" alt="snoopy from the peanuts">
+            <img src="win.jpg" alt="snoopy from the peanuts">
         `
     } else {
         ending.innerHTML = `
             <h2>you block head!</h2>
             <p><bold>total points: </bold> ${points}</p>
-            <img src="assets/lucy.jpg" alt="lucy van pelt">
+            <img src="lucy.jpg" alt="lucy van pelt">
         `
     }
 

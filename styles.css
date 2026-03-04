@@ -9,7 +9,7 @@
 /*importing and setting the font for all text elements for the entire game*/
 @font-face {
     font-family: 'Groundnut';
-    src: url('assets/Groundnut-yxPm.otf') format('opentype');
+    src: url('Groundnut-yxPm.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
 }
@@ -20,7 +20,7 @@ body {
     align-items: center;
     height: 100vh;
     margin: 0;
-    background-image: url(assets/background.png);
+    background-image: url(background.png);
     font-family: 'Groundnut', sans-serif;
 }
 
@@ -36,7 +36,7 @@ body {
 canvas {
     border: 1px solid #d3d3d3;
     border-radius: 30px;
-    background-image: url(assets/main_page.JPG);
+    background-image: url(main_page.JPG);
 }
 
 .buttons-wrap {
